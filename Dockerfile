@@ -22,4 +22,4 @@ USER 1001:1001
 # (Optional) Copy your python script into the image if you have one
 # COPY my_script.py .
 
-ENTRYPOINT ["/bin/bash"]
+ENTRYPOINT ["tail", "-f", "/dev/null"]
