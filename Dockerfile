@@ -9,7 +9,14 @@ RUN apk update && \
 	apk add --no-cache \
 	python3 \
 	py3-pip \
-	bash
+	bash \
+	chromium \
+	nss \
+	freetype \
+	harfbuzz \
+	ca-certificates \
+	ttf-freefont
+
 
 # 2. Install only the Neo4j Python Driver
 # This allows Python to talk to your remote DB via the Bolt protocol
